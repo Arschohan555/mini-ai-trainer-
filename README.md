@@ -1,0 +1,1 @@
+# mini-ai-model-trainer-project
